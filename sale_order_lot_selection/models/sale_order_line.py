@@ -18,7 +18,6 @@ class SaleOrderLine(models.Model):
     domain_lot_id = fields.Binary(compute="_compute_domain_lot_id")
     lot_id = fields.Many2one(
         "stock.lot",
-        "Lot",
         domain="domain_lot_id",
         copy=False,
         compute="_compute_lot_id",
@@ -63,7 +62,7 @@ class SaleOrderLine(models.Model):
 
     @api.depends("product_id", "product_uom_qty", "warehouse_id")
     def _compute_domain_lot_id(self):
-        dp = self.env["decimal.precision"].precision_get("Product Unit of Measure")
+        dp = self.env["decimal.precision"].precision_get("Product Unit")
         for sol in self:
             domain = []
             if sol.product_id and sol.product_tracking != "none":
@@ -113,7 +112,7 @@ class SaleOrderLine(models.Model):
             lambda x: x.product_id and x.product_tracking != "none" and x.move_ids
         ):
             moves = item.move_ids.filtered(lambda x: x.restrict_lot_id)
-            if all(move.state == "done" for move in moves):
+            if moves and all(move.state == "done" for move in moves):
                 raise ValidationError(
                     self.env._(
                         "You can't modify the Lot/Serial number "

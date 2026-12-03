@@ -1,6 +1,6 @@
 [project]
 name = "odoo-addons-oca-sale-workflow"
-version = "19.0.20261016.2"
+version = "19.0.20261117.0"
 dependencies = [
     "odoo-addon-partner_contact_sale_info_propagation==19.0.*",
     "odoo-addon-partner_sale_pivot==19.0.*",
@@ -35,11 +35,13 @@ dependencies = [
     "odoo-addon-sale_invoice_blocking==19.0.*",
     "odoo-addon-sale_invoice_frequency==19.0.*",
     "odoo-addon-sale_invoice_plan==19.0.*",
+    "odoo-addon-sale_invoice_policy==19.0.*",
     "odoo-addon-sale_invoice_to_partner==19.0.*",
     "odoo-addon-sale_last_price_info==19.0.*",
     "odoo-addon-sale_line_name_option==19.0.*",
     "odoo-addon-sale_manual_delivery==19.0.*",
     "odoo-addon-sale_minimum_amount==19.0.*",
+    "odoo-addon-sale_mrp_bom==19.0.*",
     "odoo-addon-sale_order_amount_to_invoice==19.0.*",
     "odoo-addon-sale_order_approval_block==19.0.*",
     "odoo-addon-sale_order_archive==19.0.*",
@@ -59,6 +61,7 @@ dependencies = [
     "odoo-addon-sale_order_line_route_visible==19.0.*",
     "odoo-addon-sale_order_line_section==19.0.*",
     "odoo-addon-sale_order_line_sequence==19.0.*",
+    "odoo-addon-sale_order_line_smartbutton==19.0.*",
     "odoo-addon-sale_order_line_tag==19.0.*",
     "odoo-addon-sale_order_lot_selection==19.0.*",
     "odoo-addon-sale_order_manual_lock==19.0.*",
@@ -79,6 +82,9 @@ dependencies = [
     "odoo-addon-sale_partner_delay==19.0.*",
     "odoo-addon-sale_partner_incoterm==19.0.*",
     "odoo-addon-sale_partner_primeship==19.0.*",
+    "odoo-addon-sale_partner_sale_contact==19.0.*",
+    "odoo-addon-sale_partner_sale_contact_on_project==19.0.*",
+    "odoo-addon-sale_partner_sale_contact_website_sale==19.0.*",
     "odoo-addon-sale_partner_selectable_option==19.0.*",
     "odoo-addon-sale_pricelist_display_surcharge==19.0.*",
     "odoo-addon-sale_pricelist_global_rule==19.0.*",
@@ -99,6 +105,7 @@ dependencies = [
     "odoo-addon-sale_stock_secondary_unit==19.0.*",
     "odoo-addon-sale_substate==19.0.*",
     "odoo-addon-sale_transaction_form_link==19.0.*",
+    "odoo-addon-sale_triple_discount==19.0.*",
     "odoo-addon-sale_validity_auto_cancel==19.0.*",
     "odoo-addon-sale_wishlist==19.0.*",
     "odoo-addon-sales_team_security==19.0.*",
