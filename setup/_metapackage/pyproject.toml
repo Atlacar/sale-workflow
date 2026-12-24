@@ -1,6 +1,6 @@
 [project]
 name = "odoo-addons-oca-sale-workflow"
-version = "19.0.20261117.0"
+version = "19.0.20261208.3"
 dependencies = [
     "odoo-addon-partner_contact_sale_info_propagation==19.0.*",
     "odoo-addon-partner_sale_pivot==19.0.*",
@@ -23,6 +23,7 @@ dependencies = [
     "odoo-addon-sale_confirm_group==19.0.*",
     "odoo-addon-sale_delivery_split_date==19.0.*",
     "odoo-addon-sale_delivery_state==19.0.*",
+    "odoo-addon-sale_discount_display_amount==19.0.*",
     "odoo-addon-sale_elaboration==19.0.*",
     "odoo-addon-sale_elaboration_brand==19.0.*",
     "odoo-addon-sale_exception==19.0.*",
@@ -57,6 +58,7 @@ dependencies = [
     "odoo-addon-sale_order_line_no_print==19.0.*",
     "odoo-addon-sale_order_line_note==19.0.*",
     "odoo-addon-sale_order_line_price_history==19.0.*",
+    "odoo-addon-sale_order_line_price_lock_by_pricelist==19.0.*",
     "odoo-addon-sale_order_line_price_source==19.0.*",
     "odoo-addon-sale_order_line_route_visible==19.0.*",
     "odoo-addon-sale_order_line_section==19.0.*",
@@ -86,10 +88,13 @@ dependencies = [
     "odoo-addon-sale_partner_sale_contact_on_project==19.0.*",
     "odoo-addon-sale_partner_sale_contact_website_sale==19.0.*",
     "odoo-addon-sale_partner_selectable_option==19.0.*",
+    "odoo-addon-sale_partner_shipping_default_partner_invoice==19.0.*",
     "odoo-addon-sale_pricelist_display_surcharge==19.0.*",
     "odoo-addon-sale_pricelist_global_rule==19.0.*",
     "odoo-addon-sale_product_multi_add==19.0.*",
+    "odoo-addon-sale_product_multiple_qty==19.0.*",
     "odoo-addon-sale_product_set==19.0.*",
+    "odoo-addon-sale_purchase_stock_auto_cancel==19.0.*",
     "odoo-addon-sale_purchase_stock_auto_confirm==19.0.*",
     "odoo-addon-sale_quotation_number==19.0.*",
     "odoo-addon-sale_require_po_doc==19.0.*",
@@ -98,6 +103,7 @@ dependencies = [
     "odoo-addon-sale_start_end_dates==19.0.*",
     "odoo-addon-sale_stock_delivery_address==19.0.*",
     "odoo-addon-sale_stock_delivery_state==19.0.*",
+    "odoo-addon-sale_stock_line_sequence==19.0.*",
     "odoo-addon-sale_stock_partner_warehouse==19.0.*",
     "odoo-addon-sale_stock_picking_blocking==19.0.*",
     "odoo-addon-sale_stock_picking_note==19.0.*",
