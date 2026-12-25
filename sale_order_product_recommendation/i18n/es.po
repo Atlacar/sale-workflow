@@ -299,7 +299,7 @@ msgstr "Productos"
 #. module: sale_order_product_recommendation
 #: model:ir.model.fields,field_description:sale_order_product_recommendation.field_sale_order_recommendation__recommendations_order
 msgid "Recommendations Order"
-msgstr "Recomendaciones Pedido"
+msgstr "Orden de las recomendaciones"
 
 #. module: sale_order_product_recommendation
 #: model_terms:ir.ui.view,arch_db:sale_order_product_recommendation.view_order_form
