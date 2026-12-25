@@ -52,8 +52,16 @@
                                 <field name="product_name" optional="show" />
                                 <field name="price_unit" optional="show" />
                                 <field name="times_delivered" optional="show" />
-                                <field name="units_delivered" optional="show" />
-                                <field name="units_included" widget="numeric_step" />
+                                <field
+                                    name="units_delivered"
+                                    string="Delivered"
+                                    optional="show"
+                                />
+                                <field
+                                    name="units_included"
+                                    string="To include"
+                                    widget="numeric_step"
+                                />
                                 <field
                                     name="sale_uom_id"
                                     optional="show"

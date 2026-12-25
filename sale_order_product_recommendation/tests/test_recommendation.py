@@ -49,7 +49,8 @@ class RecommendationCaseTests(RecommendationCase):
         self.assertEqual(wiz_line_prod3.units_included, 0)
         # Only 1 product if limited as such
         wizard.line_amount = 1
-        wizard.generate_recommendations()
+        action = wizard.generate_recommendations()
+        self.assertEqual(action["name"], "Recommended Products for this Customer")
         self.assertEqual(len(wizard.line_ids), 2)
 
     def test_recommendations_ordered_by_category(self):

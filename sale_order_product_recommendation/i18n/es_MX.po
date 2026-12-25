@@ -32,6 +32,11 @@ msgid "Default months backwards to generate recommendations"
 msgstr "Meses hacia atrás predeterminados para generar recomendaciones"
 
 #. module: sale_order_product_recommendation
+#: model_terms:ir.ui.view,arch_db:sale_order_product_recommendation.sale_order_recommendation_view_form
+msgid "Delivered"
+msgstr "Entregadas"
+
+#. module: sale_order_product_recommendation
 #: model_terms:ir.ui.view,arch_db:sale_order_product_recommendation.res_config_settings_view_form_sale
 msgid "If this is selected, it will take care by default on                                 Delivery Address instead of customer on sale orders                                 recommendation"
 msgstr "Si se selecciona, las recomendaciones usan de forma predeterminada la dirección de entrega en lugar del cliente"
@@ -53,6 +58,17 @@ msgid "Product recommendation price origin"
 msgstr "Origen del precio en las recomendaciones"
 
 #. module: sale_order_product_recommendation
+#. odoo-python
+#: code:addons/sale_order_product_recommendation/wizards/sale_order_recommendation.py:0
+msgid "Recommended Products for this Customer"
+msgstr "Productos recomendados para este cliente"
+
+#. module: sale_order_product_recommendation
 #: model_terms:ir.ui.view,arch_db:sale_order_product_recommendation.res_config_settings_view_form_sale
 msgid "Sale order product recommendation domain"
 msgstr "Filtro de productos recomendados en órdenes de venta"
+
+#. module: sale_order_product_recommendation
+#: model_terms:ir.ui.view,arch_db:sale_order_product_recommendation.sale_order_recommendation_view_form
+msgid "To include"
+msgstr "Por agregar"

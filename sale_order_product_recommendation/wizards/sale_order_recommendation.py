@@ -125,6 +125,7 @@ class SaleOrderRecommendation(models.TransientModel):
         """Tell the client to close the wizard and open it again."""
         return {
             "type": "ir.actions.act_window",
+            "name": self.env._("Recommended Products for this Customer"),
             "res_model": self._name,
             "res_id": self.id,
             "view_mode": "form",
